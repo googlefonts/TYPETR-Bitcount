@@ -104,7 +104,7 @@ shaperglot==0.5.0
 six==1.16.0
 skia-pathops==0.8.0
 smmap==5.0.0
-soupsieve==2.4.1
+soupsieve==4.0
 sre-yield==1.2
 stack-data==0.6.3
 statmake==0.6.0
